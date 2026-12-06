@@ -41,7 +41,7 @@ From the project root, run:
 streamlit run app.py
 ```
 
-Streamlit opens the app in your browser, usually at `http://localhost:8501`. Enter a message or choose one of the suggested prompts to start chatting.
+Streamlit opens the app in your browser, usually at [http://localhost:8501/](http://localhost:8501/). Enter a message or choose one of the suggested prompts to start chatting.
 
 ## Run the terminal chatbot
 
@@ -63,3 +63,5 @@ Type `exit` to end the terminal chat. Both modes use the same Groq API key and m
 For a beginner-to-end-to-end LangChain explanation with concise concepts and runnable code examples, see [the LangChain Study Guide](docs/LANGCHAIN_STUDY_GUIDE.md).
 
 For graph-based workflows, state, loops, tools, checkpoints, and human approval, see [the LangGraph Study Guide](docs/LANGGRAPH_STUDY_GUIDE.md).
+
+For one notebook per LangGraph topic, see the [LangGraph tutorials](langgraph_tutorials/).
